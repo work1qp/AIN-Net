@@ -169,10 +169,10 @@ Because neural-network training can exhibit minor run-to-run variation, the fixe
 | Ablation results | `evaluation/01_multirun_metrics.ipynb` |
 | Percentile analysis | To be added |
 | Spatial reconstruction maps | `evaluation/06_spatial_reconstruction_maps.ipynb` |
-| Adaptive interaction analysis | To be added |
-| Zonal-mean profiles | To be added |
+| Adaptive interaction analysis | 02_baseline_bootstrap.ipynb |
+| Zonal-mean profiles | 08_zonal_mean_analysis.ipynb |
 | Bias maps | `evaluation/09_bias_map_analysis.ipynb` |
-| Computational complexity | To be added |
+| Computational complexity | 05_complexity_analysis.ipynb |
 
 The remaining notebook filenames will be inserted after the final repository audit.
 
