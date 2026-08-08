@@ -186,6 +186,5 @@ A fixed archival version of the repository will be deposited in Zenodo. The fina
 
 For questions concerning the repository or reproduction workflow, contact:
 
-**Quratul Ain**  
-[Institution]  
-[Email address]
+**Quratul Ain**    
+quratulain@ssuet.edu.pk
