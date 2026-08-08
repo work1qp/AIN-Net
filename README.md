@@ -165,14 +165,14 @@ Because neural-network training can exhibit minor run-to-run variation, the fixe
 | Manuscript output | Reproduction notebook |
 |---|---|
 | Overall quantitative performance | `evaluation/01_multirun_metrics.ipynb` |
-| Baseline bootstrap comparisons | To be added |
+| Baseline bootstrap comparisons | `evaluation/02_baseline_bootstrap.ipynb` |
 | Ablation results | `evaluation/01_multirun_metrics.ipynb` |
-| Percentile analysis | To be added |
+| Percentile analysis | `evaluation/03_percentile_analysis.ipynb`|
 | Spatial reconstruction maps | `evaluation/06_spatial_reconstruction_maps.ipynb` |
-| Adaptive interaction analysis | 02_baseline_bootstrap.ipynb |
-| Zonal-mean profiles | 08_zonal_mean_analysis.ipynb |
+| Adaptive interaction analysis | `evaluation/02_baseline_bootstrap.ipynb` |
+| Zonal-mean profiles |  `evaluation/08_zonal_mean_analysis.ipynb` |
 | Bias maps | `evaluation/09_bias_map_analysis.ipynb` |
-| Computational complexity | 05_complexity_analysis.ipynb |
+| Computational complexity | `evaluation/05_complexity_analysis.ipynb` |
 
 The remaining notebook filenames will be inserted after the final repository audit.
 
