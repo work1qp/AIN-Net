@@ -1,0 +1,4 @@
+model,High MAE,Low MAE
+UNet,0.0581,0.0532
+Attention-ResUNet,0.0487,0.0685
+AIN-Net,0.0491,0.0446

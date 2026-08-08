@@ -1,0 +1,47 @@
+{
+  "analysis": "Four-panel temporal-mean spatial reconstruction comparison",
+  "temporal_reduction": "Arithmetic mean over the complete test-year time dimension",
+  "data_are_normalized": true,
+  "input_files": {
+    "ERA5-derived": "predictions/y_test.npy",
+    "UNet": "predictions/y_pred_modelunet.npy",
+    "Attention-ResUNet": "predictions/y_pred_dagBhum.npy",
+    "AIN-Net": "predictions/y_pred_dagEhum.npy"
+  },
+  "array_shape": [
+    365,
+    48,
+    64
+  ],
+  "geographic_domain": {
+    "west_degE": 60.75,
+    "east_degE": 76.5,
+    "south_degN": 24.25,
+    "north_degN": 36.0
+  },
+  "display": {
+    "colormap": "YlGnBu",
+    "lower_percentile": 2.0,
+    "upper_percentile": 98.0,
+    "vmin": 0.11419853568077087,
+    "vmax": 0.5401502251625061,
+    "colorbar_label": "Normalized near-surface specific humidity",
+    "png_dpi": 600
+  },
+  "outputs": {
+    "figure_png": "figures/spatial_reconstruction_comparison_pakistan.png",
+    "figure_pdf": "figures/spatial_reconstruction_comparison_pakistan.pdf",
+    "summary_csv": "results_data/spatial_reconstruction_summary.csv",
+    "mean_fields_npz": "results_data/spatial_reconstruction_mean_fields.npz",
+    "input_manifest_csv": "results_data/spatial_reconstruction_input_manifest.csv"
+  },
+  "geographic_boundaries": "Cartopy Natural Earth 10 m land, ocean, borders, coastlines, and rivers",
+  "software": {
+    "python": "3.12.13",
+    "platform": "Linux-6.6.122+-x86_64-with-glibc2.35",
+    "numpy": "2.0.2",
+    "pandas": "2.2.2",
+    "matplotlib": "3.10.0",
+    "cartopy": "0.25.0"
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "pipeline_source": "KnownmodelBaseline_Unet.ipynb",
+  "scope_note": "The pipeline starts from the exact ERA5-derived daily hus file and the two CMIP6 predictor files deposited in data/. The upstream ERA5 d2m/sp derivation is described in the manuscript and is not reconstructed in this reviewer workflow.",
+  "source_files": {
+    "ERA5 daily specific humidity": "data/ERA5_hus_daily_0p25deg_2005_2014.nc",
+    "CMIP6 huss": "data/huss_day_EC-Earth3-CC_historical_r1i1p1f1_gr_20050101-20141231.nc",
+    "CMIP6 tas": "data/tas_day_EC-Earth3-CC_historical_r1i1p1f1_gr_20050101-20141231.nc"
+  },
+  "source_dataset_attributes": {
+    "ERA5": {
+      "GRIB_centre": "ecmf",
+      "GRIB_centreDescription": "European Centre for Medium-Range Weather Forecasts",
+      "GRIB_subCentre": "0",
+      "Conventions": "CF-1.7",
+      "institution": "European Centre for Medium-Range Weather Forecasts",
+      "history": "2025-03-02T17:14 GRIB to CDM+CF via cfgrib-0.9.15.0/ecCodes-2.39.0 with {\"source\": \"tmp32h5kq3h/data.grib\", \"filter_by_keys\": {\"stream\": [\"oper\"], \"stepType\": [\"instant\"]}, \"encode_cf\": [\"parameter\", \"time\", \"geography\", \"vertical\"]}"
+    },
+    "CMIP6_tas": {
+      "Conventions": "CF-1.7 CMIP-6.2",
+      "activity_id": "CMIP",
+      "branch_method": "standard",
+      "branch_time_in_child": "0.0",
+      "branch_time_in_parent": "0.0",
+      "contact": "cmip6-data@ec-earth.org",
+      "creation_date": "2020-12-11T11:55:56Z",
+      "data_specs_version": "01.00.31",
+      "experiment": "all-forcing simulation of the recent past",
+      "experiment_id": "historical",
+      "external_variables": "areacella",
+      "forcing_index": "1",
+      "frequency": "day",
+      "further_info_url": "https://furtherinfo.es-doc.org/CMIP6.EC-Earth-Consortium.EC-Earth3-CC.historical.none.r1i1p1f1",
+      "grid": "T255L91",
+      "grid_label": "gr",
+      "history": "2020-12-11T11:55:33Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.;\nprocessed by ece2cmor v1.4.0, git rev. 91c83b029cad779d245d6ce78c004feae130c3a1\n",
+      "initialization_index": "1",
+      "institution": "AEMET, Spain; BSC, Spain; CNR-ISAC, Italy; DMI, Denmark; ENEA, Italy; FMI, Finland; Geomar, Germany; ICHEC, Ireland; ICTP, Italy; IDL, Portugal; IMAU, The Netherlands; IPMA, Portugal; KIT, Karlsruhe, Germany; KNMI, The Netherlands; Lund University, Sweden; Met Eireann, Ireland; NLeSC, The Netherlands; NTNU, Norway; Oxford University, UK; surfSARA, The Netherlands; SMHI, Sweden; Stockholm University, Sweden; Unite ASTR, Belgium; University College Dublin, Ireland; University of Bergen, Norway; University of Copenhagen, Denmark; University of Helsinki, Finland; University of Santiago de Compostela, Spain; Uppsala University, Sweden; Utrecht University, The Netherlands; Vrije Universiteit Amsterdam, the Netherlands; Wageningen University, The Netherlands. Mailing address: EC-Earth consortium, Rossby Center, Swedish Meteorological and Hydrological Institute/SMHI, SE-601 76 Norrkoping, Sweden",
+      "institution_id": "EC-Earth-Consortium",
+      "mip_era": "CMIP6",
+      "nominal_resolution": "100 km",
+      "parent_activity_id": "CMIP",
+      "parent_experiment_id": "piControl",
+      "parent_mip_era": "CMIP6",
+      "parent_source_id": "EC-Earth3-CC",
+      "parent_time_units": "days since 1850-01-01",
+      "parent_variant_label": "r1i1p1f1",
+      "physics_index": "1",
+      "product": "model-output",
+      "realization_index": "1",
+      "realm": "atmos",
+      "source": "EC-Earth3-CC (2019): \naerosol: none\natmos: IFS cy36r4 (TL255, linearly reduced Gaussian grid equivalent to 512 x 256 longitude/latitude; 91 levels; top level 0.01 hPa)\natmosChem: TM5 (3 x 2 degrees; 120 x 90 longitude/latitude; 34 levels; top level: 0.1 hPa)\nland: HTESSEL (land surface scheme built in IFS) and LPJ-GUESS v4\nlandIce: none\nocean: NEMO3.6 (ORCA1 tripolar primarily 1 degree with meridional refinement down to 1/3 degree in the tropics; 362 x 292 longitude/latitude; 75 levels; top grid cell 0-1 m)\nocnBgchem: PISCES v2\nseaIce: LIM3",
+      "source_id": "EC-Earth3-CC",
+      "source_type": "AOGCM BGC",
+      "sub_experiment": "none",
+      "sub_experiment_id": "none",
+      "table_id": "day",
+      "table_info": "Creation Date:(05 February 2020) MD5:c5e58f06f37e3e1138f923b649c04764",
+      "title": "EC-Earth3-CC output prepared for CMIP6",
+      "tracking_id": "hdl:21.14100/e8b28a87-1116-47a1-97d1-7d28ad4cf40a",
+      "variable_id": "tas",
+      "variant_info": "forcing: Nat.Ant. Member generated from autosubmit member fc0",
+      "variant_label": "r1i1p1f1",
+      "license": "CMIP6 model data produced by EC-Earth-Consortium is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License (https://creativecommons.org/licenses). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file) and at http://www.ec-earth.org. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.",
+      "cmor_version": "3.5.0"
+    },
+    "CMIP6_huss": {
+      "Conventions": "CF-1.7 CMIP-6.2",
+      "activity_id": "CMIP",
+      "branch_method": "standard",
+      "branch_time_in_child": "0.0",
+      "branch_time_in_parent": "0.0",
+      "contact": "cmip6-data@ec-earth.org",
+      "creation_date": "2020-12-11T11:56:01Z",
+      "data_specs_version": "01.00.31",
+      "experiment": "all-forcing simulation of the recent past",
+      "experiment_id": "historical",
+      "external_variables": "areacella",
+      "forcing_index": "1",
+      "frequency": "day",
+      "further_info_url": "https://furtherinfo.es-doc.org/CMIP6.EC-Earth-Consortium.EC-Earth3-CC.historical.none.r1i1p1f1",
+      "grid": "T255L91",
+      "grid_label": "gr",
+      "history": "2020-12-11T11:55:35Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.;\nprocessed by ece2cmor v1.4.0, git rev. 91c83b029cad779d245d6ce78c004feae130c3a1\n",
+      "initialization_index": "1",
+      "institution": "AEMET, Spain; BSC, Spain; CNR-ISAC, Italy; DMI, Denmark; ENEA, Italy; FMI, Finland; Geomar, Germany; ICHEC, Ireland; ICTP, Italy; IDL, Portugal; IMAU, The Netherlands; IPMA, Portugal; KIT, Karlsruhe, Germany; KNMI, The Netherlands; Lund University, Sweden; Met Eireann, Ireland; NLeSC, The Netherlands; NTNU, Norway; Oxford University, UK; surfSARA, The Netherlands; SMHI, Sweden; Stockholm University, Sweden; Unite ASTR, Belgium; University College Dublin, Ireland; University of Bergen, Norway; University of Copenhagen, Denmark; University of Helsinki, Finland; University of Santiago de Compostela, Spain; Uppsala University, Sweden; Utrecht University, The Netherlands; Vrije Universiteit Amsterdam, the Netherlands; Wageningen University, The Netherlands. Mailing address: EC-Earth consortium, Rossby Center, Swedish Meteorological and Hydrological Institute/SMHI, SE-601 76 Norrkoping, Sweden",
+      "institution_id": "EC-Earth-Consortium",
+      "mip_era": "CMIP6",
+      "nominal_resolution": "100 km",
+      "parent_activity_id": "CMIP",
+      "parent_experiment_id": "piControl",
+      "parent_mip_era": "CMIP6",
+      "parent_source_id": "EC-Earth3-CC",
+      "parent_time_units": "days since 1850-01-01",
+      "parent_variant_label": "r1i1p1f1",
+      "physics_index": "1",
+      "product": "model-output",
+      "realization_index": "1",
+      "realm": "atmos",
+      "source": "EC-Earth3-CC (2019): \naerosol: none\natmos: IFS cy36r4 (TL255, linearly reduced Gaussian grid equivalent to 512 x 256 longitude/latitude; 91 levels; top level 0.01 hPa)\natmosChem: TM5 (3 x 2 degrees; 120 x 90 longitude/latitude; 34 levels; top level: 0.1 hPa)\nland: HTESSEL (land surface scheme built in IFS) and LPJ-GUESS v4\nlandIce: none\nocean: NEMO3.6 (ORCA1 tripolar primarily 1 degree with meridional refinement down to 1/3 degree in the tropics; 362 x 292 longitude/latitude; 75 levels; top grid cell 0-1 m)\nocnBgchem: PISCES v2\nseaIce: LIM3",
+      "source_id": "EC-Earth3-CC",
+      "source_type": "AOGCM BGC",
+      "sub_experiment": "none",
+      "sub_experiment_id": "none",
+      "table_id": "day",
+      "table_info": "Creation Date:(05 February 2020) MD5:c5e58f06f37e3e1138f923b649c04764",
+      "title": "EC-Earth3-CC output prepared for CMIP6",
+      "tracking_id": "hdl:21.14100/0ecdb0f4-1191-43ec-a678-887f090880e8",
+      "variable_id": "huss",
+      "variant_info": "forcing: Nat.Ant. Member generated from autosubmit member fc0",
+      "variant_label": "r1i1p1f1",
+      "license": "CMIP6 model data produced by EC-Earth-Consortium is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License (https://creativecommons.org/licenses). Consult https://pcmdi.llnl.gov/CMIP6/TermsOfUse for terms of use governing CMIP6 output, including citation requirements and proper acknowledgment. Further information about this data, including some limitations, can be found via the further_info_url (recorded as a global attribute in this file) and at http://www.ec-earth.org. The data producers and data providers make no warranty, either express or implied, including, but not limited to, warranties of merchantability and fitness for a particular purpose. All liabilities arising from the supply of the information (including any liability arising in negligence) are excluded to the fullest extent permitted by law.",
+      "cmor_version": "3.5.0"
+    }
+  },
+  "variables": {
+    "input_channel_0": "CMIP6 EC-Earth3-CC tas",
+    "input_channel_1": "CMIP6 EC-Earth3-CC huss",
+    "target": "ERA5-derived daily hus"
+  },
+  "time_period": {
+    "start": "2005-01-01",
+    "end": "2014-12-31",
+    "number_of_days": 3652
+  },
+  "splits": {
+    "training": {
+      "years": "2005-2011",
+      "samples": 2556
+    },
+    "validation": {
+      "years": "2012-2013",
+      "samples": 731
+    },
+    "test": {
+      "years": "2014",
+      "samples": 365
+    }
+  },
+  "spatial_processing": {
+    "regridding": "xarray linear interpolation to ERA5 latitude/longitude coordinates",
+    "fill_value": "extrapolate",
+    "crop_method": "center crop using integer indices",
+    "crop_indices": {
+      "latitude": [
+        3,
+        51
+      ],
+      "longitude": [
+        1,
+        65
+      ]
+    },
+    "final_shape": [
+      48,
+      64
+    ],
+    "latitude_range": [
+      24.25,
+      36.0
+    ],
+    "longitude_range": [
+      60.75,
+      76.5
+    ]
+  },
+  "normalization": {
+    "method": "separate training-only min-max scaling with epsilon 1e-8",
+    "clipping_applied": false,
+    "parameters": {
+      "tas_min": 230.5080253346127,
+      "tas_max": 317.6838982705937,
+      "huss_min": 6.578530272660757e-05,
+      "huss_max": 0.0243927745489345,
+      "era5_min": 0.0001181077168439515,
+      "era5_max": 0.02919722907245159
+    }
+  },
+  "array_shapes": {
+    "X_train": [
+      2556,
+      48,
+      64,
+      2
+    ],
+    "y_train": [
+      2556,
+      48,
+      64,
+      1
+    ],
+    "X_validation": [
+      731,
+      48,
+      64,
+      2
+    ],
+    "y_validation": [
+      731,
+      48,
+      64,
+      1
+    ],
+    "X_test": [
+      365,
+      48,
+      64,
+      2
+    ],
+    "y_test": [
+      365,
+      48,
+      64,
+      1
+    ]
+  },
+  "array_dtypes": {
+    "X_train": "float64",
+    "y_train": "float32",
+    "X_validation": "float64",
+    "y_validation": "float32",
+    "X_test": "float64",
+    "y_test": "float32"
+  }
+}

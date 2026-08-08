@@ -1,0 +1,26 @@
+{
+  "analysis": "Zonal-mean specific-humidity profile",
+  "reference_file": "predictions/y_test.npy",
+  "prediction_files": {
+    "UNet": "predictions/y_pred_modelunet.npy",
+    "Attention-ResUNet": "predictions/y_pred_dagBhum.npy",
+    "AIN-Net": "predictions/y_pred_dagEhum.npy"
+  },
+  "calculation": "Temporal mean followed by longitudinal mean",
+  "reference_shading": "Population standard deviation across longitude of the time-mean ERA5-derived field; this is spatial spread, not statistical uncertainty",
+  "data_are_normalized": true,
+  "latitude_min_degN": 24.25,
+  "latitude_max_degN": 36.0,
+  "latitude_points": 48,
+  "array_shape": [
+    365,
+    48,
+    64
+  ],
+  "outputs": {
+    "figure_png": "figures/zonal_mean_pakistan.png",
+    "figure_pdf": "figures/zonal_mean_pakistan.pdf",
+    "profile_csv": "results_data/zonal_mean_profiles.csv",
+    "summary_csv": "results_data/zonal_mean_profile_summary.csv"
+  }
+}

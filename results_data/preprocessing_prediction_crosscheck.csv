@@ -1,0 +1,3 @@
+Array,Existing file,Status,Shape match,Dtype match,Exact match,"Allclose (atol=1e-7, rtol=1e-7)",Max abs difference,Mean abs difference,Existing SHA256
+X_test,predictions/X_test.npy,COMPARED READ-ONLY,True,True,True,True,0.0,0.0,af50185c455c3071f876bf4513a27b1deea661ee6f7d9efe327621cd476a9cec
+y_test,predictions/y_test.npy,COMPARED READ-ONLY,True,True,True,True,0.0,0.0,3685938d15a93c443e7fcb7e19226eaece70453311ed75c75ec956ea3aadb036

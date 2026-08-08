@@ -1,0 +1,44 @@
+{
+  "analysis": "Time-mean normalized spatial bias maps",
+  "bias_definition": "mean over time of (model prediction minus ERA5-derived reference)",
+  "reference_file": "predictions/y_test.npy",
+  "prediction_files": {
+    "UNet": "predictions/y_pred_modelunet.npy",
+    "Attention-ResUNet": "predictions/y_pred_dagBhum.npy",
+    "AIN-Net": "predictions/y_pred_dagEhum.npy"
+  },
+  "array_shape": [
+    365,
+    48,
+    64
+  ],
+  "geographic_domain": {
+    "west_degE": 60.75,
+    "east_degE": 76.5,
+    "south_degN": 24.25,
+    "north_degN": 36.0
+  },
+  "display": {
+    "colormap": "RdBu_r",
+    "bias_limit": 0.06,
+    "colorbar_ticks": [
+      -0.06,
+      -0.04,
+      -0.02,
+      0.0,
+      0.02,
+      0.04,
+      0.06
+    ],
+    "center": 0.0,
+    "units": "normalized"
+  },
+  "outputs": {
+    "figure_png": "figures/bias_maps_pakistan.png",
+    "figure_pdf": "figures/bias_maps_pakistan.pdf",
+    "summary_csv": "results_data/bias_map_summary.csv",
+    "bias_fields_npz": "results_data/bias_map_fields.npz",
+    "input_manifest_csv": "results_data/bias_map_input_manifest.csv"
+  },
+  "geographic_boundaries": "Cartopy Natural Earth 10 m land, ocean, borders, coastlines, and rivers"
+}

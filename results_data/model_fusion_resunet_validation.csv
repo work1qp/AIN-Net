@@ -1,0 +1,2 @@
+Model,Input shape,Output shape,Trainable parameters,Non-trainable parameters,Total parameters,Expected total parameters,Validation status,Input streams,Fusion operation,Output activation,Optimizer,Learning rate,Loss,Metric,TensorFlow version
+Fusion-ResUNet,"(None, 48, 64, 2)","(None, 48, 64, 1)",9741953,5888,9747841,9747841,Passed,tas and huss,concatenation followed by 1x1 convolution,sigmoid,Adam,0.0010000000474974513,mse,mae,2.20.0

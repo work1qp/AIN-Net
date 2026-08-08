@@ -1,0 +1,7 @@
+model,humidity_regime,percentile_condition,threshold,metric,value
+UNet,High humidity,>=95th percentile,0.45103001594543457,MAE,0.05808516709428085
+UNet,Low humidity,<=5th percentile,0.12120876461267471,MAE,0.05324285300938707
+Attention-ResUNet,High humidity,>=95th percentile,0.45103001594543457,MAE,0.04869755514358219
+Attention-ResUNet,Low humidity,<=5th percentile,0.12120876461267471,MAE,0.06847904112778212
+AIN-Net,High humidity,>=95th percentile,0.45103001594543457,MAE,0.04905116430630809
+AIN-Net,Low humidity,<=5th percentile,0.12120876461267471,MAE,0.044617583975195885

@@ -1,0 +1,5 @@
+model,total_parameters,gflops,approximate_gmacs,inference_time_mean_ms,inference_time_sd_ms,inference_time_median_ms,peak_gpu_memory_mb,weights_file_size_mb,gpu_name,tensorflow_version
+Fusion-ResUNet,9747841,4.359,2.18,3.587,0.131,3.559,78.85,37.41,Tesla T4,2.20.0
+Fusion-ResUNet-PM,15217825,6.761,3.38,4.58,0.019,4.577,153.27,58.28,Tesla T4,2.20.0
+AIN-Net,15388546,5.824,2.912,5.132,0.228,5.047,206.68,59.02,Tesla T4,2.20.0
+AIN-Net (Half-width),13245762,4.833,2.417,4.913,0.175,4.836,183.7,50.85,Tesla T4,2.20.0

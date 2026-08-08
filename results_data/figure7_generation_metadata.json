@@ -1,0 +1,32 @@
+{
+  "analysis": "Adaptive interaction behavior across low- and high-variability atmospheric conditions",
+  "source_figure": "Figure 7 extracted from the uploaded notebook",
+  "input_files": {
+    "X_test": "predictions/X_test.npy",
+    "y_test": "predictions/y_test.npy",
+    "y_pred_dagEhum": "predictions/y_pred_dagEhum.npy",
+    "gate_maps": "predictions/gate_maps.npy"
+  },
+  "selected_indices": {
+    "low_variability_index": 352,
+    "high_variability_index": 244
+  },
+  "selection_rule": "minimum and maximum spatial standard deviation of input humidity field",
+  "humidity_channel": 1,
+  "residual_definition": "reference minus AIN-Net reconstruction",
+  "grid": {
+    "latitude_min_degN": 23.5,
+    "latitude_max_degN": 37.0,
+    "longitude_min_degE": 60.5,
+    "longitude_max_degE": 77.0,
+    "n_lat": 48,
+    "n_lon": 64
+  },
+  "gate_processing": "gate maps resized to 48 \u00d7 64 with tf.image.resize",
+  "outputs": {
+    "figure_png": "figures/Figure7_AdaptiveInteraction_LowHighVariability.png",
+    "figure_pdf": "figures/Figure7_AdaptiveInteraction_LowHighVariability.pdf",
+    "selection_csv": "results_data/figure7_selected_cases.csv",
+    "manifest_csv": "results_data/figure7_input_manifest.csv"
+  }
+}

@@ -1,0 +1,3 @@
+case,sample_index,humidity_spatial_std,selection_rule
+Low spatial variability,352,0.03887730464339256,minimum spatial standard deviation of input humidity
+High spatial variability,244,0.3335915505886078,maximum spatial standard deviation of input humidity

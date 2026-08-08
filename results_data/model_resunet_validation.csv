@@ -1,0 +1,2 @@
+Model,Input shape,Output shape,Trainable parameters,Non-trainable parameters,Total parameters,Expected total parameters,Validation status,Output activation,Optimizer,Learning rate,Loss,Metric,TensorFlow version
+ResUNet,"(None, 48, 64, 2)","(None, 48, 64, 1)",9682753,5632,9688385,9688385,Passed,sigmoid,Adam,0.0010000000474974513,mse,mae,2.20.0
